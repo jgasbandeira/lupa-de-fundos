@@ -1,0 +1,35 @@
+{
+ "atualizado": "2026-12-26T16:41:11.614Z",
+ "ultima_cota": "2026-12-24",
+ "fundos": 38116,
+ "com_serie_diaria": 26852,
+ "so_cadastro": 11264,
+ "fundos_ativos": 34021,
+ "inicio": "2000-01-03",
+ "cotas": 47340726,
+ "tamanho_mb": 408,
+ "fontes": {
+  "cdi": "Banco Central (SGS 12)",
+  "ibov": "B3 (IBOV)",
+  "IPCA": "Ipeadata (PRECOS12_IPCAG12), variação mensal distribuída nos dias úteis",
+  "IGPM": "Ipeadata (IGP12_IGPMG12), variação mensal distribuída nos dias úteis",
+  "IMAB": "ANBIMA (IMAB)",
+  "IMAB5": "ANBIMA (IMAB5)",
+  "IMAB5MAIS": "ANBIMA (IMAB5MAIS)",
+  "IRFM": "ANBIMA (IRFM)",
+  "IMAS": "ANBIMA (IMAS)",
+  "IMAGERAL": "ANBIMA (IMAGERAL)",
+  "IHFA": "ANBIMA (IHFA)",
+  "SMLL": "B3 (SMLL)",
+  "IDIV": "B3 (IDIV)",
+  "IFIX": "B3 (IFIX)",
+  "USD": "Yahoo Finance (BRL=X)",
+  "SPXBRL": "Yahoo Finance (^GSPC) × dólar"
+ },
+ "avisos": [
+  "IPCA: fetch failed. Usando a série publicada anteriormente.",
+  "IGP-M: fetch failed. Usando a série publicada anteriormente.",
+  "cadastro de instrumentos da B3 indisponível; ETFs identificados pelo nome"
+ ],
+ "com_mensal": 6243
+}
