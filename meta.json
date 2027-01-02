@@ -1,0 +1,36 @@
+{
+ "atualizado": "2027-01-02T17:07:18.246Z",
+ "ultima_cota": "2026-12-31",
+ "fundos": 38045,
+ "com_serie_diaria": 26852,
+ "so_cadastro": 11193,
+ "fundos_ativos": 33968,
+ "inicio": "2000-01-03",
+ "cotas": 47334316,
+ "tamanho_mb": 411,
+ "fontes": {
+  "cdi": "Banco Central (SGS 12)",
+  "ibov": "Yahoo Finance (^BVSP)",
+  "IPCA": "Ipeadata (PRECOS12_IPCAG12), variação mensal distribuída nos dias úteis",
+  "IGPM": "Ipeadata (IGP12_IGPMG12), variação mensal distribuída nos dias úteis",
+  "IMAB": "ANBIMA (IMAB)",
+  "IMAB5": "ANBIMA (IMAB5)",
+  "IMAB5MAIS": "ANBIMA (IMAB5MAIS)",
+  "IRFM": "ANBIMA (IRFM)",
+  "IMAS": "ANBIMA (IMAS)",
+  "IMAGERAL": "ANBIMA (IMAGERAL)",
+  "IHFA": "ANBIMA (IHFA)",
+  "SMLL": "B3 (SMLL)",
+  "IDIV": "B3 (IDIV)",
+  "IFIX": "B3 (IFIX)",
+  "USD": "Ipeadata (GM366_ERC366): PTAX venda",
+  "SPXBRL": "Yahoo Finance (^GSPC) × dólar"
+ },
+ "avisos": [
+  "Small Caps: HTTP 403: <!doctype html><html lang=\"pt-BR\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"robots\" content=\"noindex,. Usando a série publicada anteriormente.",
+  "IDIV: HTTP 403: <!doctype html><html lang=\"pt-BR\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"robots\" content=\"noindex,. Usando a série publicada anteriormente.",
+  "IFIX: HTTP 403: <!doctype html><html lang=\"pt-BR\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"robots\" content=\"noindex,. Usando a série publicada anteriormente.",
+  "cadastro de instrumentos da B3 indisponível; ETFs identificados pelo nome"
+ ],
+ "com_mensal": 6237
+}
